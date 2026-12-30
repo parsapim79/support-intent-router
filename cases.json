@@ -1,0 +1,7 @@
+[
+["Need my invoice","billing"],["BILLING!","billing"],["رسید پرداخت","billing"],["فاکتور میخوام","billing"],["Email my receipt","billing"],["فاكتور","billing"],
+["Login failed","access"],["SIGN IN","access"],["password reset","access"],["مشکل ورود","access"],["رمز فراموش شده","access"],["sign   in?","access"],
+["Pricing?","plans"],["plan details","plans"],["upgrade","plans"],["قیمت چنده؟","plans"],["پلن جدید","plans"],["قيمت","plans"],
+["Refund invoice","human_review"],["report fraud","human_review"],["human please","human_review"],["اپراتور","human_review"],["بازگشت وجه","human_review"],["مشکل ورود و تقلب","human_review"],
+["","clarify"],["سلام","clarify"],["login and pricing","clarify"],["پلن و فاکتور","clarify"],["planet","clarify"],["agentless","clarify"]
+]
